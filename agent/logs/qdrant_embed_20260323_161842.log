@@ -1,0 +1,6 @@
+2026-03-23 16:18:43,928 - INFO - 日志文件: logs\qdrant_embed_20260323_161842.log
+2026-03-23 16:18:43,928 - INFO - 进度文件: embedding_progress.json
+2026-03-23 16:18:44,616 - INFO - HTTP Request: POST http://localhost:6333/collections/tech_docs/points/query "HTTP/1.1 200 OK"
+2026-03-23 16:18:45,106 - INFO - HTTP Request: POST http://localhost:6333/collections/tech_docs/points/query "HTTP/1.1 200 OK"
+2026-03-23 16:19:04,127 - INFO - HTTP Request: POST http://localhost:6333/collections/tech_docs/points/query "HTTP/1.1 200 OK"
+2026-03-23 16:19:04,178 - INFO - HTTP Request: POST http://localhost:6333/collections/tech_docs/points/query "HTTP/1.1 200 OK"

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package captcha;
+
+option go_package = "./pb";
+
+service CaptchaSolver {
+  rpc Solve (SolveRequest) returns (SolveResponse) {}
+}
+
+message SolveRequest {
+  string url = 1;
+}
+
+message SolveResponse {
+  bool success = 1;
+  string user_agent = 2;
+  map<string, string> cookies = 3;
+  string content = 4; // Optional: return full content if needed
+}

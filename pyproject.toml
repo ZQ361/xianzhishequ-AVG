@@ -1,0 +1,16 @@
+[project]
+name = "xianzhishequ-crawler"
+version = "0.1.0"
+description = "Crawler for xianzhishequ"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "camoufox>=0.1.0",
+    "browserforge>=1.0.0",
+    "grpcio>=1.59.0",
+    "grpcio-tools>=1.59.0",
+    "protobuf>=4.25.0",
+]
+
+[tool.uv]
+dev-dependencies = []
