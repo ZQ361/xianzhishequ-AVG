@@ -9,3 +9,4 @@ if __name__ == "__main__":
         print(f"置信度: {result['confidence']}")
         print(f"相关文章数: {len(result['related_articles'])}")
         print(f"回答:\n{result['answer']}")
+        print(f"over")
